@@ -1,0 +1,15 @@
+# Requirements for Secure LLM Inference Implementation
+# Based on Zhang et al. (2025) paper
+
+# Core dependencies
+numpy>=1.21.0
+tenseal>=0.3.14  # For CKKS homomorphic encryption
+
+# Optional for full implementation
+torch>=2.0.0  # For actual LLM integration
+transformers>=4.30.0  # For loading models like ChatGLM2
+peft>=0.4.0  # For LoRA fine-tuning
+
+# Development
+jupyter>=1.0.0
+matplotlib>=3.5.0
